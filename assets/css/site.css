@@ -202,6 +202,27 @@ main { padding: 56px 0 80px; }
 .intro strong { color: var(--accent); }
 .intro .btn-row, .intro .socials { justify-content: center; }
 
+.press-list {
+	list-style: none;
+	margin: 0;
+	padding: 28px 0;
+	border-top: 1px solid var(--line);
+	border-bottom: 1px solid var(--line);
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 18px 40px;
+}
+.press-list a {
+	font-family: Georgia, "Times New Roman", serif;
+	font-weight: 700;
+	font-size: 1.2rem;
+	color: #8a928d;
+	white-space: nowrap;
+	transition: color 0.15s;
+}
+.press-list a:hover { color: var(--accent); text-decoration: none; }
+
 /* ---------- Cards ---------- */
 
 .grid { display: grid; gap: 24px; }
@@ -287,6 +308,8 @@ a.pub-title:hover { color: var(--accent); }
 .cover-img img { width: 100%; border-radius: 6px; box-shadow: 0 6px 18px rgba(20,30,25,0.18); transition: transform 0.15s; }
 .cover-img:hover img { transform: translateY(-3px); }
 .tag.cover-tag { background: var(--accent-soft); color: var(--accent); }
+a.tag.award-tag { background: #f3eadb; color: #7a5a1e; }
+a.tag.award-tag:hover { text-decoration: none; background: #ead9bb; }
 
 /* ---------- Outreach ---------- */
 
