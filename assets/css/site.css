@@ -311,6 +311,16 @@ a.pub-title:hover { color: var(--accent); }
 a.tag.award-tag { background: #f3eadb; color: #7a5a1e; }
 a.tag.award-tag:hover { text-decoration: none; background: #ead9bb; }
 
+/* ---------- Short CV ---------- */
+
+.cv-section { padding: 28px 0; border-top: 1px solid var(--line); }
+.cv-section:first-child { border-top: 0; padding-top: 0; }
+.cv-section h2 { font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 16px; }
+.cv-list { display: grid; grid-template-columns: 150px 1fr; gap: 12px 24px; margin: 0; }
+.cv-list dt { color: var(--muted); font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+.cv-list dd { margin: 0; }
+.cv-place { color: var(--muted); font-size: 0.93rem; }
+
 /* ---------- Outreach ---------- */
 
 .feature-photo { margin: 0 0 40px; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); aspect-ratio: 21 / 9; }
@@ -355,6 +365,8 @@ a.tag.award-tag:hover { text-decoration: none; background: #ead9bb; }
 	.section { margin-top: 52px; }
 	.grid-2, .grid-3 { grid-template-columns: 1fr; }
 	.pub-year { grid-template-columns: 1fr; gap: 10px; }
+	.cv-list { grid-template-columns: 1fr; gap: 2px; }
+	.cv-list dd { margin-bottom: 12px; }
 	.cover-img { width: 200px; margin-bottom: 36px; }
 	.footer-grid { grid-template-columns: 1fr; gap: 24px; }
 	.feature-photo { aspect-ratio: 4 / 3; }
